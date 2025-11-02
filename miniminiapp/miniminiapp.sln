@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "miniminiapp", "miniminiapp\miniminiapp.csproj", "{A77181B3-E961-4723-9545-064EEF7C794B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A77181B3-E961-4723-9545-064EEF7C794B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A77181B3-E961-4723-9545-064EEF7C794B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A77181B3-E961-4723-9545-064EEF7C794B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A77181B3-E961-4723-9545-064EEF7C794B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C149C694-2EA0-4A2C-8BD5-307B9F29A27A}
+	EndGlobalSection
+EndGlobal

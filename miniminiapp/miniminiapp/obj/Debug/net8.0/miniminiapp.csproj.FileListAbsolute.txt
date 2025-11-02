@@ -1,0 +1,14 @@
+C:\Users\hasanvm\Desktop\miniminiapp\miniminiapp\bin\Debug\net8.0\miniminiapp.exe
+C:\Users\hasanvm\Desktop\miniminiapp\miniminiapp\bin\Debug\net8.0\miniminiapp.deps.json
+C:\Users\hasanvm\Desktop\miniminiapp\miniminiapp\bin\Debug\net8.0\miniminiapp.runtimeconfig.json
+C:\Users\hasanvm\Desktop\miniminiapp\miniminiapp\bin\Debug\net8.0\miniminiapp.dll
+C:\Users\hasanvm\Desktop\miniminiapp\miniminiapp\bin\Debug\net8.0\miniminiapp.pdb
+C:\Users\hasanvm\Desktop\miniminiapp\miniminiapp\obj\Debug\net8.0\miniminiapp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hasanvm\Desktop\miniminiapp\miniminiapp\obj\Debug\net8.0\miniminiapp.AssemblyInfoInputs.cache
+C:\Users\hasanvm\Desktop\miniminiapp\miniminiapp\obj\Debug\net8.0\miniminiapp.AssemblyInfo.cs
+C:\Users\hasanvm\Desktop\miniminiapp\miniminiapp\obj\Debug\net8.0\miniminiapp.csproj.CoreCompileInputs.cache
+C:\Users\hasanvm\Desktop\miniminiapp\miniminiapp\obj\Debug\net8.0\miniminiapp.dll
+C:\Users\hasanvm\Desktop\miniminiapp\miniminiapp\obj\Debug\net8.0\refint\miniminiapp.dll
+C:\Users\hasanvm\Desktop\miniminiapp\miniminiapp\obj\Debug\net8.0\miniminiapp.pdb
+C:\Users\hasanvm\Desktop\miniminiapp\miniminiapp\obj\Debug\net8.0\miniminiapp.genruntimeconfig.cache
+C:\Users\hasanvm\Desktop\miniminiapp\miniminiapp\obj\Debug\net8.0\ref\miniminiapp.dll
